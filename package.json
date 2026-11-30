@@ -60,16 +60,16 @@
 		"yaml": "2.9.1"
 	},
 	"devDependencies": {
-		"@electron/asar": "4.3.1",
+		"@electron/asar": "4.3.4",
 		"@types/klaw": "3.0.8",
 		"@types/mime-types": "3.0.1",
-		"@types/node": "26.6.6",
-		"@vitest/coverage-v8": "5.0.5",
-		"electron": "45.1.0",
-		"oxfmt": "0.75.0",
-		"oxlint": "1.90.0",
+		"@types/node": "26.6.11",
+		"@vitest/coverage-v8": "5.1.2",
+		"electron": "45.5.0",
+		"oxfmt": "0.80.0",
+		"oxlint": "1.95.0",
 		"typescript": "7.0.2",
-		"vitest": "5.0.5"
+		"vitest": "5.1.2"
 	},
 	"devEngines": {
 		"packageManager": {
